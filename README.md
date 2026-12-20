@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-  <h3>🟢 Live Demo: <a href="http://demandsense.duckdns.org">demandsense.duckdns.org</a></h3>
+  <h3>🟢 Live Demo: <a href="https://demand-sense-w4ba.vercel.app/">demand-sense-w4ba.vercel.app</a></h3>
 </div>
 
 <br />
